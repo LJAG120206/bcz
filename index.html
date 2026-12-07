@@ -7,7 +7,7 @@
   <title>Berger Couverture Zinguerie — Couvreur-zingueur à Bron</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,8 +15,12 @@
 
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="brand-mark" href="#accueil" aria-label="Berger Couverture Zinguerie — accueil">
-        <img src="assets/logo-bcz.jpeg" alt="Berger Couverture Zinguerie" width="56" height="56">
+      <a class="brand" href="#accueil">
+        <img src="assets/logo-bcz.jpeg" alt="" width="48" height="48">
+        <span class="brand__text">
+          <span class="brand__name">Berger</span>
+          <span class="brand__activity">Couverture Zinguerie</span>
+        </span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation" data-nav-toggle>
         <span class="nav-toggle__label">Menu</span>
@@ -40,25 +44,33 @@
       </div>
       <div class="hero__content">
         <p class="hero__brand">Berger Couverture Zinguerie</p>
-        <h1>La zinguerie soignée qui protège votre toiture</h1>
-        <p class="hero__lead">Artisan couvreur-zingueur à Bron : gouttières, abergements, faîtages et pose de Velux, réalisés dans les règles de l’art.</p>
+        <h1>Zinguerie d’atelier, précision de chantier</h1>
+        <p class="hero__lead">Artisan couvreur-zingueur à Bron. Nous protégeons vos toitures par un travail du zinc exigeant, une couverture durable et une pose Velux maîtrisée.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#contact">Demander un devis</a>
-          <a class="btn btn--ghost" href="#zinguerie">Découvrir la zinguerie</a>
+          <a class="btn btn--ghost" href="#zinguerie">Notre zinguerie</a>
         </div>
       </div>
     </section>
 
-    <section id="zinguerie" class="section section--zinc">
+    <section class="trust" aria-label="Points forts">
+      <div class="trust__inner">
+        <p><strong>Bron</strong> et agglomération lyonnaise</p>
+        <p><strong>Zinguerie</strong> sur mesure</p>
+        <p><strong>Velux</strong> pose &amp; remplacement</p>
+      </div>
+    </section>
+
+    <section id="zinguerie" class="section">
       <div class="section__grid">
         <div class="section__copy reveal">
-          <p class="eyebrow">Savoir-faire principal</p>
-          <h2>Zinguerie sur mesure</h2>
-          <p>Le zinc est la signature de notre métier. Nous façonnons et posons les ouvrages qui assurent l’étanchéité durable de votre couverture : noues, bandeaux, couvertines, descentes et habillages de cheminée.</p>
+          <p class="eyebrow">01 — Savoir-faire principal</p>
+          <h2>La zinguerie, cœur de métier</h2>
+          <p>Nous façonnons et posons les ouvrages métalliques qui assurent l’étanchéité durable de votre couverture. Chaque détail — noue, solin, couvertine ou descente — est traité avec la rigueur d’un atelier.</p>
           <ul class="checklist">
             <li>Gouttières et chéneaux en zinc naturel ou prépatiné</li>
             <li>Abergements et solins autour des percements</li>
-            <li>Couvertines de murets et acrotères</li>
+            <li>Couvertines de murets et d’acrotères</li>
             <li>Réparation et reprise d’étanchéité métallique</li>
           </ul>
         </div>
@@ -68,10 +80,10 @@
       </div>
     </section>
 
-    <section id="couverture" class="section section--cover">
+    <section id="couverture" class="section section--alt">
       <div class="section__grid section__grid--reverse">
         <div class="section__copy reveal">
-          <p class="eyebrow">Toiture</p>
+          <p class="eyebrow">02 — Toiture</p>
           <h2>Couverture traditionnelle et moderne</h2>
           <p>De la tuile canal à la membrane d’étanchéité, nous rénovons et entretenons les toitures pour préserver l’enveloppe du bâtiment et prolonger la durée de vie de vos ouvrages zinc.</p>
           <ul class="checklist">
@@ -87,10 +99,10 @@
       </div>
     </section>
 
-    <section id="velux" class="section section--velux">
+    <section id="velux" class="section">
       <div class="section__grid">
         <div class="section__copy reveal">
-          <p class="eyebrow">Lumière naturelle</p>
+          <p class="eyebrow">03 — Lumière naturelle</p>
           <h2>Installateur Velux</h2>
           <p>Apportez du jour dans vos combles avec une pose Velux maîtrisée : découpe, raccordements zinc et isolation soignée pour une étanchéité parfaite autour de la fenêtre de toit.</p>
           <ul class="checklist">
@@ -106,30 +118,40 @@
       </div>
     </section>
 
-    <section id="realisations" class="section section--works">
+    <section id="realisations" class="section section--alt">
       <div class="section__intro reveal">
-        <p class="eyebrow">Sur le terrain</p>
+        <p class="eyebrow">04 — Sur le terrain</p>
         <h2>Réalisations</h2>
-        <p>Quelques chantiers qui illustrent notre exigence sur le zinc, la couverture et la pose de fenêtres de toit.</p>
+        <p>Des chantiers qui montrent notre exigence sur le zinc, la couverture et la pose de fenêtres de toit.</p>
       </div>
       <div class="works">
         <figure class="works__item works__item--wide reveal">
           <img src="images/realisation-couvertine.jpg" alt="Couvertine en zinc posée sur un acrotère" width="1600" height="1200">
-          <figcaption>Couvertine zinc — finition d’acrotère</figcaption>
+          <figcaption>
+            <span class="works__label">Zinguerie</span>
+            <span>Couvertine zinc — finition d’acrotère</span>
+          </figcaption>
         </figure>
         <figure class="works__item reveal reveal--delay">
           <img src="images/realisation-velux.jpg" alt="Pose Velux avec abergements zinc entre tuiles canal" width="800" height="600">
-          <figcaption>Velux et abergements zinc</figcaption>
+          <figcaption>
+            <span class="works__label">Velux</span>
+            <span>Abergements zinc et fenêtre de toit</span>
+          </figcaption>
         </figure>
         <figure class="works__item reveal reveal--delay-2">
           <img src="images/realisation-toit-plat.jpg" alt="Toiture terrasse en cours avec bandeaux métalliques" width="1600" height="1200">
-          <figcaption>Toiture terrasse et bandeaux</figcaption>
+          <figcaption>
+            <span class="works__label">Couverture</span>
+            <span>Toiture terrasse et bandeaux</span>
+          </figcaption>
         </figure>
       </div>
     </section>
 
-    <section id="engagement" class="section section--promise">
+    <section id="engagement" class="section">
       <div class="promise reveal">
+        <div class="promise__rule" aria-hidden="true"></div>
         <p class="eyebrow">Engagement</p>
         <h2>Un artisan de proximité, du devis à la réception</h2>
         <p>Basés à Bron, nous intervenons auprès des particuliers et des professionnels pour des travaux durables, lisibles et soignés — avec la zinguerie comme fil conducteur de chaque chantier.</p>
@@ -140,18 +162,29 @@
       <div class="contact reveal">
         <div class="contact__copy">
           <p class="eyebrow">Contact</p>
-          <h2>Parlons de votre toiture</h2>
-          <p>Expliquez-nous votre besoin : réparation zinc, réfection de couverture ou pose de Velux. Nous revenons vers vous rapidement pour un devis clair.</p>
-          <a class="btn btn--primary" href="mailto:max.berger@gmail.com">Écrire un e-mail</a>
+          <h2>Échangeons sur votre projet</h2>
+          <p>Réparation zinc, réfection de couverture ou pose de Velux : décrivez votre besoin, nous revenons vers vous rapidement avec un devis clair.</p>
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="mailto:max.berger@gmail.com">Écrire un e-mail</a>
+            <a class="btn btn--secondary" href="tel:+33600000000">Appeler</a>
+          </div>
         </div>
-        <aside class="contact__card">
-          <img class="contact__logo" src="assets/logo-bcz-contact.jpeg" alt="Logo Berger Couverture Zinguerie" width="220" height="135">
-          <address>
-            <p>Rue Maréchal Leclerc</p>
-            <p>69500 Bron</p>
-            <p><a href="tel:+33600000000">06&nbsp;00&nbsp;00&nbsp;00&nbsp;00</a></p>
-            <p><a href="mailto:max.berger@gmail.com">max.berger@gmail.com</a></p>
-          </address>
+        <aside class="contact__panel" aria-label="Coordonnées">
+          <img class="contact__logo" src="assets/logo-bcz-contact.jpeg" alt="Logo Berger Couverture Zinguerie" width="200" height="123">
+          <dl class="contact__details">
+            <div>
+              <dt>Adresse</dt>
+              <dd>Rue Maréchal Leclerc<br>69500 Bron</dd>
+            </div>
+            <div>
+              <dt>Téléphone</dt>
+              <dd><a href="tel:+33600000000">06&nbsp;00&nbsp;00&nbsp;00&nbsp;00</a></dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:max.berger@gmail.com">max.berger@gmail.com</a></dd>
+            </div>
+          </dl>
           <div class="contact__map">
             <iframe
               title="Carte — Berger Couverture Zinguerie à Bron"
@@ -167,8 +200,8 @@
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <p><strong>Berger Couverture Zinguerie</strong> — Couvreur-zingueur &amp; installateur Velux à Bron</p>
-      <p class="site-footer__meta">© <span data-year></span> Berger Couverture Zinguerie</p>
+      <p><strong>Berger Couverture Zinguerie</strong><span>Couvreur-zingueur &amp; installateur Velux · Bron</span></p>
+      <p class="site-footer__meta">© <span data-year></span></p>
     </div>
   </footer>
 
